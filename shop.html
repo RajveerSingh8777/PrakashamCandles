@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Prakasham Aromatic Candles</title>
+
+    <link rel="stylesheet" href="shopstyle.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">GLOW CANDLES</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart</a></li>
+        </ul>
+
+    </nav>
+
+    <section class="page-header">
+        <h1>Our Collection</h1>
+        <p>Discover handcrafted candles for every mood.</p>
+    </section>
+
+    <section class="shop-container">
+
+        <div class="shop-top">
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search candles...">
+            </div>
+
+            <div class="filter-box">
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    <option value="Scented">Scented</option>
+                    <option value="Luxury">Luxury</option>
+                    <option value="Gift">Gift Sets</option>
+                    <option value="Decorative">Decorative</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="products" id="productGrid">
+
+            <div class="card" data-category="Scented">
+                <img src="flowerimg.jpeg" art="flower bouquet">
+                <div class="card-content">
+                    <h3>Flower bouquet</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹499</div>
+                    <button onclick='addToCart({id:1,name:"Vanilla Bliss",price:499,image:"flowerimg.jpeg"})'>
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Luxury">
+                <img src="https://images.unsplash.com/photo-1612198790700-0ff08cb726e5?q=80&w=800">
+                <div class="card-content">
+                    <h3>Midnight Amber</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹899</div>
+                    <button onclick='addToCart({id:2,name:"Rose Bloom",price:649,image:"https://images.unsplash.com/photo-1612198790700-0ff08cb726e5?q=80&w=800"})'>
+                        Add To Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Gift">
+                <img src="https://images.unsplash.com/photo-1616628182509-6c7d5ea1b8a4?q=80&w=800">
+                <div class="card-content">
+                    <h3>Rose Bloom</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹649</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Decorative">
+                <img src="https://images.unsplash.com/photo-1608181831718-6d534a7f24b0?q=80&w=800">
+                <div class="card-content">
+                    <h3>Ocean Breeze</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹599</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Luxury">
+                <img src="https://images.unsplash.com/photo-1596436889106-be35e843f974?q=80&w=800">
+                <div class="card-content">
+                    <h3>Golden Glow</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹799</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Scented">
+                <img src="https://images.unsplash.com/photo-1583947582886-f40ec95dd752?q=80&w=800">
+                <div class="card-content">
+                    <h3>Lavender Dream</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹699</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Gift">
+                <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?q=80&w=800">
+                <div class="card-content">
+                    <h3>Gift Box Deluxe</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹1499</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+            <div class="card" data-category="Decorative">
+                <img src="https://images.unsplash.com/photo-1602526432604-029f0d5f9f3f?q=80&w=800">
+                <div class="card-content">
+                    <h3>Marble Candle</h3>
+                    <p>Lorem ipsum dolor sit amet.</p>
+                    <div class="price">₹999</div>
+                    <button onclick="addToCart()">Add To Cart</button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Prakasham Aromatic Candles</h3>
+        <p>Handcrafted elegance for every home.</p>
+        <p style="margin-top:10px;">© 2026 All Rights Reserved</p>
+    </footer>
+
+    <script>
+
+        const searchInput = document.getElementById("searchInput");
+        const categoryFilter = document.getElementById("categoryFilter");
+        const cards = document.querySelectorAll(".card");
+
+        function filterProducts() {
+
+            const searchValue =
+                searchInput.value.toLowerCase();
+
+            const categoryValue =
+                categoryFilter.value;
+
+            cards.forEach(card => {
+
+                const title =
+                    card.querySelector("h3")
+                        .innerText
+                        .toLowerCase();
+
+                const category =
+                    card.dataset.category;
+
+                const matchesSearch =
+                    title.includes(searchValue);
+
+                const matchesCategory =
+                    categoryValue === "all" ||
+                    category === categoryValue;
+
+                if (matchesSearch && matchesCategory) {
+                    card.style.display = "block";
+                }
+                else {
+                    card.style.display = "none";
+                }
+
+            });
+
+        }
+
+        searchInput.addEventListener(
+            "keyup",
+            filterProducts
+        );
+
+        categoryFilter.addEventListener(
+            "change",
+            filterProducts
+        );
+        function addToCart(product) {
+
+            let cart =
+                JSON.parse(
+                    localStorage.getItem("cart")
+                ) || [];
+
+            let existing =
+                cart.find(item => item.id === product.id);
+
+            if (existing) {
+
+                existing.quantity++;
+
+            } else {
+
+                cart.push({
+                    ...product,
+                    quantity: 1
+                });
+
+            }
+
+            localStorage.setItem(
+                "cart",
+                JSON.stringify(cart)
+            );
+
+            alert("Added To Cart");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

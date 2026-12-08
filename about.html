@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Us | Glow Candles</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#FAF8F5;
+color:#333;
+line-height:1.7;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.nav-links{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+.hero{
+background:#F1ECE6;
+padding:100px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+color:#666;
+}
+
+.section{
+padding:80px 8%;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+.story{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.story img{
+width:100%;
+border-radius:15px;
+}
+
+.story-text h2{
+margin-bottom:20px;
+font-size:2rem;
+}
+
+.story-text p{
+margin-bottom:15px;
+color:#666;
+}
+
+.values{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.value-card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+text-align:center;
+}
+
+.value-card h3{
+margin-bottom:15px;
+}
+
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.member{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+text-align:center;
+}
+
+.member img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.member-content{
+padding:20px;
+}
+
+.member h3{
+margin-bottom:10px;
+}
+
+.cta{
+background:#F1ECE6;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta h2{
+margin-bottom:15px;
+font-size:2rem;
+}
+
+.cta p{
+max-width:700px;
+margin:auto;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#D8C3A5;
+padding:14px 30px;
+border-radius:30px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+footer{
+background:white;
+text-align:center;
+padding:30px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+
+.story{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:2rem;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">GLOW CANDLES</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="cart.html">Cart</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<h1>Our Story</h1>
+
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Creating beautiful handcrafted candles that bring warmth,
+comfort, and elegance into every home.
+</p>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<div class="story">
+
+<img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=1200" alt="Our Story">
+
+<div class="story-text">
+
+<h2>Handcrafted With Passion</h2>
+
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Voluptatum, distinctio. Nisi molestiae reprehenderit
+officiis deserunt blanditiis quasi.
+</p>
+
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Temporibus possimus consequatur, commodi perspiciatis
+ducimus aliquid unde.
+</p>
+
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Neque voluptate praesentium minima, explicabo error
+voluptatum.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 style="text-align:center;">Our Values</h2>
+
+<div class="values">
+
+<div class="value-card">
+<h3>Natural Ingredients</h3>
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+</div>
+
+<div class="value-card">
+<h3>Eco Friendly</h3>
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+</div>
+
+<div class="value-card">
+<h3>Handcrafted Quality</h3>
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+</div>
+
+<div class="value-card">
+<h3>Customer First</h3>
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="container">
+
+<h2 style="text-align:center;">Meet The Team</h2>
+
+<div class="team">
+
+<div class="member">
+
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800">
+
+<div class="member-content">
+
+<h3>Jane Doe</h3>
+
+<p>Founder & Creative Director</p>
+
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800">
+
+<div class="member-content">
+
+<h3>John Smith</h3>
+
+<p>Product Development</p>
+
+</div>
+
+</div>
+
+<div class="member">
+
+<img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800">
+
+<div class="member-content">
+
+<h3>Emily Brown</h3>
+
+<p>Marketing Manager</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Bring Warmth To Every Moment</h2>
+
+<p>
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+Explore our collection and discover your perfect candle.
+</p>
+
+<a href="shop.html" class="btn">Shop Collection</a>
+
+</section>
+
+<footer>
+
+<h3>Glow Candles</h3>
+
+<p>
+Handcrafted candles designed to create beautiful moments.
+</p>
+
+<br>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
